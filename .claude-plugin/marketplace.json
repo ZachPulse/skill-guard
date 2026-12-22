@@ -1,0 +1,15 @@
+{
+  "name": "devdad",
+  "owner": { "name": "DevDad community", "url": "https://www.skool.com/devdad" },
+  "description": "Free tools from the DevDad community.",
+  "plugins": [
+    {
+      "name": "skill-guard",
+      "source": "./",
+      "description": "Check your computer for the fake skills.sh agent skills from December 2026, and vet every new skill before it is installed.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "security"
+    }
+  ]
+}

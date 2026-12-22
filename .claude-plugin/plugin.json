@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "skill-guard",
+  "version": "1.0.0",
+  "description": "Check your computer for the fake skills.sh agent skills from December 2026, and vet every new skill before it is installed. Read-only, no network calls. Free from the DevDad community.",
+  "author": { "name": "DevDad community", "url": "https://www.skool.com/devdad" },
+  "homepage": "https://github.com/ZachPulse/skill-guard",
+  "repository": "https://github.com/ZachPulse/skill-guard",
+  "license": "MIT",
+  "keywords": ["security", "skills", "supply-chain", "claude-code", "cursor", "codex"],
+  "skills": "./skills/"
+}
