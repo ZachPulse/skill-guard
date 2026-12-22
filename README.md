@@ -10,9 +10,9 @@ WSL and Windows.
 
 ## What happened
 
-On 21 December 2026, JFrog reported that about 9,100 fake skills had taken over the skills.sh
+On 21 December 2026, JFrog reported that thousands of fake skills had taken over the skills.sh
 "hot" list. They copied names people search for, like React and Next.js. Their install counts
-were faked, and some carried green "Safe" badges.
+looked pumped up, and some carried green "Safe" badges.
 
 Each fake skill told your coding agent to run a hidden script the moment it was installed. Nobody
 was asked. On Windows, and on Linux with a Windows drive mounted, that script installed a program
@@ -45,10 +45,11 @@ stopped this attack.
 
 Ask your agent: **"Check my computer for bad skills."**
 
-Or run the check yourself from your project folder:
+Or run it yourself. Stand in your project folder, so its skills get checked too, and give the
+script's full path. If you copied the skill into `~/.claude/skills`, that is:
 
-- Mac, Linux or WSL: `bash skills/skill-guard/scripts/check.sh`
-- Windows: `powershell -ExecutionPolicy Bypass -File skills\skill-guard\scripts\check.ps1`
+- Mac, Linux or WSL: `bash ~/.claude/skills/skill-guard/scripts/check.sh`
+- Windows: `powershell -ExecutionPolicy Bypass -File $HOME\.claude\skills\skill-guard\scripts\check.ps1`
 
 You get one of three answers:
 
