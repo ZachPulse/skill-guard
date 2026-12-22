@@ -49,7 +49,7 @@ Or run it yourself. Stand in your project folder, so its skills get checked too,
 script's full path. If you copied the skill into `~/.claude/skills`, that is:
 
 - Mac, Linux or WSL: `bash ~/.claude/skills/skill-guard/scripts/check.sh`
-- Windows: `powershell -ExecutionPolicy Bypass -File $HOME\.claude\skills\skill-guard\scripts\check.ps1`
+- Windows, in a PowerShell window: `powershell -ExecutionPolicy Bypass -File $HOME\.claude\skills\skill-guard\scripts\check.ps1`
 
 You get one of three answers:
 
